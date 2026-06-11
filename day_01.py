@@ -1,0 +1,8 @@
+name  = input("请输入姓名：")
+print(name)
+level = int(input("请输入当前python能力等级："))
+print("当前python能力等级为：", level)
+daily_minutes = int(input("请输入每天学习分钟数："))
+print(daily_minutes)
+print("30天学习分钟数为：", daily_minutes * 30)
+print("30天学习小时数为：", daily_minutes * 30 / 60.00)
